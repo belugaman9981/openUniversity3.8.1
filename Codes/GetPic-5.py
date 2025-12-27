@@ -47,8 +47,9 @@ if __name__ == '__main__':
     urlPic = 'https://www.ivsky.com/tupian/haiyangshijie'
     
     for i in range(1):
-        pass
+        if i == 1:
+            pass
 
-    else:
-        url = urlPic + "index_" + str(i) + "html"
-        get_picture(url)
+        else:
+            url = urlPic + "index_" + str(i) + "html"
+            get_picture(url)
