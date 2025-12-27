@@ -53,3 +53,4 @@ if __name__ == '__main__':
         else:
             url = urlPic + "index_" + str(i) + "html"
             get_picture(url)
+            
