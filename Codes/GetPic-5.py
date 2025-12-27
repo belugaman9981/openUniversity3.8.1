@@ -23,7 +23,7 @@ def get_picture(picUrl):
         
 
 def downloadPics(htmlPic, headName):
-    re.findall('<div class="il_img"><a href=".*?"'
+    pics = re.findall('<div class="il_img"><a href=".*?"'
             'target="_blank"><img src="(.*?)" alt= ".*?">', htmlPic)
     
     for pic in pics:
