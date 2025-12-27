@@ -5,11 +5,10 @@ from urllib import request
 def getPicHtml(url):
     with request.urlopen(url) as f:
         content = f.read()
-        print(content)
+        return content;
         
-        for k, v in f.getheaders():
-            print('%s: %s' % (k, v))
-        
+    
+def createImg(content):
         
 if __name__ == '__main__':
     url = "https://tieba.baidu.com/p/2555125530?pn=1"
